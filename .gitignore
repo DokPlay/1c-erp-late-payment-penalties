@@ -1,0 +1,24 @@
+/.local/
+/dist/
+*.[1][cC][dD]
+*.[dD][tT]
+*.[cC][fF]
+*.[cC][fF][uU]
+*.[lL][iI][cC]
+
+# Local 1C lock files, logs, infobase lists and installation media
+*.[1][cC][lL]
+*.[1][cC][gG]
+*.[lL][gG][dD]
+*.[lL][gG][pP]
+*.[vV]8[iI]
+*.[bB][aA][kK]
+*.[lL][oO][gG]
+
+# Local credentials and keys
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12

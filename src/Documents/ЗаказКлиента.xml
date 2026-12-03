@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Document uuid="fe38fa77-7fd8-556e-af90-9bb1c6a5c11a">
+<InternalInfo><xr:GeneratedType name="DocumentObject.ЗаказКлиента" category="Object">
+				<xr:TypeId>0fc201fe-ee8a-52e0-a89d-095f91c2974d</xr:TypeId>
+				<xr:ValueId>53cb21fe-9300-591a-a920-9ca798542a33</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="DocumentRef.ЗаказКлиента" category="Ref">
+				<xr:TypeId>3b94be48-68e8-5680-9402-e8bc431a73be</xr:TypeId>
+				<xr:ValueId>8261f11a-6502-59ab-80ba-5d5467c9a8f3</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="DocumentSelection.ЗаказКлиента" category="Selection">
+				<xr:TypeId>6fb815a3-699c-5a8f-97c5-1e17a304c44d</xr:TypeId>
+				<xr:ValueId>bf272fd6-2822-5c7a-ba9e-a24ed896e715</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="DocumentList.ЗаказКлиента" category="List">
+				<xr:TypeId>f5a56f3d-d586-5683-a4be-c5a70e2319b3</xr:TypeId>
+				<xr:ValueId>a24014b1-6093-59b7-8341-3cc403a86076</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="DocumentManager.ЗаказКлиента" category="Manager">
+				<xr:TypeId>ce701684-4ad2-53f2-a7c2-420ad1adb3b7</xr:TypeId>
+				<xr:ValueId>aae5d085-9574-53a4-ae41-9f2b83aa490f</xr:ValueId>
+			</xr:GeneratedType></InternalInfo>
+<Properties>
+<ObjectBelonging>Adopted</ObjectBelonging><Name>ЗаказКлиента</Name><Comment/><ExtendedConfigurationObject>1ceef4a2-6b58-45a0-8a75-bb6e3004590f</ExtendedConfigurationObject>
+</Properties>
+<ChildObjects/>
+</Document>
+</MetaDataObject>

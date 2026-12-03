@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Catalog uuid="9e9fc410-e2a2-5455-b6fe-093341d3d46d">
+<InternalInfo><xr:GeneratedType name="CatalogObject.Валюты" category="Object">
+				<xr:TypeId>8be45783-38e9-51d7-9cc0-afb365dd9a0f</xr:TypeId>
+				<xr:ValueId>b9e2e925-c745-5f03-be46-ea19d6196d15</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogRef.Валюты" category="Ref">
+				<xr:TypeId>aa17c383-efbd-53ad-8da6-3c9bcd8445c0</xr:TypeId>
+				<xr:ValueId>7cd0e587-dfce-56d3-827b-fcf9452076e2</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogSelection.Валюты" category="Selection">
+				<xr:TypeId>098b7e59-c4bc-5400-8478-23bfcfd0a9eb</xr:TypeId>
+				<xr:ValueId>1967d7bb-073e-5881-a98d-14176ba6f3f2</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogList.Валюты" category="List">
+				<xr:TypeId>0a493987-44e3-58d4-a73d-388919934da1</xr:TypeId>
+				<xr:ValueId>3d66aab6-3688-59d0-802a-58cab6f329ac</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogManager.Валюты" category="Manager">
+				<xr:TypeId>a48463dc-3bc0-56ec-b60d-8b3ce6f3ff2b</xr:TypeId>
+				<xr:ValueId>4a5b5524-24c0-57e9-973a-cc68e5311d0f</xr:ValueId>
+			</xr:GeneratedType></InternalInfo>
+<Properties>
+<ObjectBelonging>Adopted</ObjectBelonging><Name>Валюты</Name><Comment/><ExtendedConfigurationObject>7aadbb67-f93e-43bb-9f53-f14d2c2a347a</ExtendedConfigurationObject>
+</Properties>
+<ChildObjects/>
+</Catalog>
+</MetaDataObject>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Catalog uuid="c3244448-4985-5824-8362-59df20bc432b">
+<InternalInfo><xr:GeneratedType name="CatalogObject.Партнеры" category="Object">
+				<xr:TypeId>d6064c62-5e5c-5b32-bf13-5a192b409fec</xr:TypeId>
+				<xr:ValueId>1a942487-7e92-533a-ba41-b42a447deb24</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogRef.Партнеры" category="Ref">
+				<xr:TypeId>aa818b75-89b6-5752-bb3d-144d645ee11a</xr:TypeId>
+				<xr:ValueId>4ec4104f-05b8-5e4d-b66a-6c2a3619155f</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogSelection.Партнеры" category="Selection">
+				<xr:TypeId>03b7298f-d084-563c-b287-b3fd75f08e1b</xr:TypeId>
+				<xr:ValueId>ccd253b8-2957-52bd-992c-aaf3c188acee</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogList.Партнеры" category="List">
+				<xr:TypeId>bf74de1e-d7e3-551c-8758-4f0df24d70f3</xr:TypeId>
+				<xr:ValueId>7dcf8dfe-76df-5dd9-9ae7-99fddccd7acf</xr:ValueId>
+			</xr:GeneratedType>
+<xr:GeneratedType name="CatalogManager.Партнеры" category="Manager">
+				<xr:TypeId>32295ec3-4531-51d5-9f4d-d713792edab5</xr:TypeId>
+				<xr:ValueId>87dce3fa-de4a-5728-b121-cc28d38f831d</xr:ValueId>
+			</xr:GeneratedType></InternalInfo>
+<Properties>
+<ObjectBelonging>Adopted</ObjectBelonging><Name>Партнеры</Name><Comment/><ExtendedConfigurationObject>bf75bcc5-82ee-4bd0-89e1-420b42c99454</ExtendedConfigurationObject>
+</Properties>
+<ChildObjects/>
+</Catalog>
+</MetaDataObject>
